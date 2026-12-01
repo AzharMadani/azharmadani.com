@@ -1,3 +1,4 @@
 # Daily JobSpy output (kept local)
 jobs-*.csv
 jobs-*.xlsx
+private/
