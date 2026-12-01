@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "robot-progress": {
+      "source": {
+        "source": "github",
+        "repo": "AzharMadani/robot-progress"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "robot-progress@robot-progress": true
+  }
+}
